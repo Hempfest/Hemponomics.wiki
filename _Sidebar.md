@@ -1,3 +1,3 @@
 ### [Home](Home/)
-#### For Developers: Implementation
+**For Developers: Implementation**
 - [Interface: AdvancedEconomy.java](./Interface:-AdvancedEconomy.java/)
