@@ -22,7 +22,7 @@ A few interface members have default implementations to provide basic translatio
 - `hasWalletAccount(String)` - deprecated (for system/npc only)
 - `hasWalletAccount(String, String)` - deprecated (system/npc)
 - `hasWalletAccount(OfflinePlayer)` - Check if a player has a Wallet. It may make sense to override this if you automatically create them
-- `hasWalletAccount(OfflinePlayer, String)` - Check if player has a Wallet in the world named by String
+- `hasWalletAccount(OfflinePlayer, String)` - Check if player has a Wallet in String world
 - `hasWalletAccount(UUID)` - Check if a UUID has a Wallet
 - `hasWalletAccount(UUID, String)` - Check if a UUID has a Wallet in String world
 ##### hasAccounts
@@ -34,26 +34,42 @@ A few interface members have default implementations to provide basic translatio
 - `hasAccount(UUID, String)` - Check if a UUID has an Account in String world.
 ##### getAccounts
 - `getAccount(String)` - deprecated (for system/npc only)
-- `getAccount(String, String)` - deprecated (system/npc)
 - `getAccount(String, AccountType)` - deprecated (system/npc)
-- `getAccount(String, AccountType, String)` - deprecated (system/npc)
-- `getAccount(String, String, String)` - deprecated (system/npc)
+- `getAccount(String, String)` - deprecated (system/npc)
 - `getAccount(OfflinePlayer, AccountType)` - Get Account for OfflinePlayer of AccountType
-- `getAccount(OfflinePlayer, AccountType, String)` - Get Account for OfflinePlayer of AccountType in String world
 - `getAccount(OfflinePlayer)` - Get Account for OfflinePlayer
-- `getAccount(OfflinePlayer, String)` - Get Account for OfflinePlayer in String world
-- `getAccount(String, OfflinePlayer, String)` - Get Account with account id String accountId for OfflinePlayer in String world
+- `getAccount(String, OfflinePlayer)` - Get Account with account id String accountId for OfflinePlayer
 - `getAccount(UUID)` - Get Account by UUID
-- `getAccount(UUID, String)` - Get Account of UUID in String world
 - `getAccount(UUID, AccountType)` - Get Account of UUID with type AccountType
-- `getAccount(UUID, AccountType, String)` - Get Account of UUID of AccountType in String world
-- `getAccount(String, UUID, String)` - Get Account with account id String accountId of UUID in String world
+- `getAccount(String, UUID)` - Get Account with account id String accountId of UUID
 ##### getWallets
 - `getWallet(String)` - deprecated (for system/npc only)
-- `getWallet(String, String)` - deprecated (system/npc)
 - `getWallet(OfflinePlayer)` - Get Wallet of OfflinePlayer
-- `getWallet(OfflinePlayer, String)` - Get Wallet of OfflinePlayer in String world
 - `getWallet(UUID)` - Get Wallet of UUID
-- `getWallet(UUID, String)` - Get Wallet of UUID in String world
-#####
-tbc
+##### createAccounts
+- `createAccount(AccountType, String)` - deprecated (for systems/npc)
+- `createAccount(AccountType, String, String)` - deprecated (system/npc)
+- `createAccount(AccountType, String, BigDecimal)` - deprecated (system/npc)
+- `createAccount(AccountType, String, String, String)` - deprecated (system/npc)
+- `createAccount(AccountType, String, String, String, BigDecimal)` - deprecated (system/npc)
+- `createAccount(AccountType, OfflinePlayer)` - Create an account of AccountType for OfflinePlayer
+- `createAccount(AccountType, OfflinePlayer, String)` - Create an account of AccountType for OfflinePlayer
+- `createAccount(AccountType, OfflinePlayer, BigDecimal)` - Create an account of AccountType for OfflinePlayer
+- `createAccount(AccountType, OfflinePlayer, String, String)` - Create an account of AccountType for OfflinePlayer
+- `createAccount(AccountType, OfflinePlayer, String, String, BigDecimal)` - Create an account of AccountType for OfflinePlayer
+- `createAccount(AccountType, UUID)` - Create an account of AccountType for OfflinePlayer
+- `createAccount(AccountType, UUID, String)` - Create an account of AccountType for OfflinePlayer
+- `createAccount(AccountType, UUID, BigDecimal)` - Create an account of AccountType for OfflinePlayer
+- `createAccount(AccountType, UUID, String, String)` - Create an account of AccountType for OfflinePlayer
+- `createAccount(AccountType, UUID, String, String, BigDecimal)` - Create an account of AccountType for OfflinePlayer
+##### deleteWalletAccounts
+- `deleteWalletAccount(Wallet)` - Delete a particular Wallet's data
+- `deleteWalletAccount(Wallet, String)` - Delete a particular Wallet's data for String world
+##### deleteAccounts
+- `deleteAccount(String)` - Delete String Account's data
+- `deleteAccount(String, String)` - Delete String Account's data for String world
+- `deleteAccount(Account)` - Delete a particular Account's data
+- `deleteAccount(Account, String)` - Delete a particular Account's data for String world
+##### Accounts
+- `getAccounts()` - Return a list of all Accounts in the system. (Use `Collections.emptyList()` if you don't want to implement this.)
+- `getAccountList()` - Return a string list of all accountIds in the system.
