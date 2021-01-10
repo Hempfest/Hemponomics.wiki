@@ -44,8 +44,9 @@ If you're interested in how else the id() system can be used, take a look at `Te
 
 ### Methods to override
 ```java
+        // Strings `world` corresponds to a specific world name
 	public abstract void setBalance(BigDecimal amount); // Define setBalance logic
-	public abstract void setBalance(BigDecimal amount, String world); // Strings `world` corresponds to a specific world name
+	public abstract void setBalance(BigDecimal amount, String world);
 
 	public abstract boolean exists(); // Return true if this Balance exists
 	public abstract boolean exists(String world); // Perform this operation in the context of world=world
